@@ -1,4 +1,4 @@
-# 数据科学和人工智能技术笔记
+su binary # 数据科学和人工智能技术笔记
 
 > 作者：[Chris Albon](https://chrisalbon.com/)
 > 
